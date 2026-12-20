@@ -1,7 +1,7 @@
 {
   "name": "fluxo-etapas",
   "displayName": "Fluxo de Etapas para Claude Code",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Plugin do Claude Code que orquestra desenvolvimento por etapas (arquiteto → implementador → revisor) com subagentes. Custo zero fora de planos de execução.",
   "author": {
     "name": "Vinicius Vieira Abreu",

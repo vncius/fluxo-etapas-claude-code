@@ -14,7 +14,7 @@ Caso contrário, faça agora a passagem de bastão, mesmo que o limite de contex
 <!-- Mesmo procedimento de skills/etapas/modelos/continuacao.md: mantenha os dois iguais. -->
 Siga estes passos em ordem:
 
-1. **Feche a etapa em andamento com segurança.** Se um subagente está rodando, espere o retorno. Não inicie etapa nova. Atualize o `PROGRESSO.md` (tarefa atual, estado parcial, decisões, pendências, último status do revisor).
+1. **Feche a etapa em andamento com segurança.** Se uma sessão ou subagente de etapa está rodando, espere a nota de retorno. Não inicie etapa nova. Atualize o `PROGRESSO.md` (tarefa atual, estado parcial, decisões, pendências, último status do revisor).
 2. **Commit, sem push.** Rode `git status`. Se houver mudanças, faça `git add` dos arquivos do trabalho (nunca segredos como `.env` ou credenciais) e `git commit -m "etapas: rodada #N — <resumo do que foi feito>"`. Nunca faça push. Se o projeto não for repositório git, avise e pule este passo.
 3. **Responda em destaque:**
 
