@@ -15,9 +15,9 @@ A skill `continuar` usa `disable-model-invocation: true`, então nem a descriç�
 
 | Componente | Função |
 |---|---|
-| Skill `etapas` | Vira a sessão em orquestradora quando você pede um plano em etapas (ou aprova um plano no plan mode). Não escreve código: coordena os subagentes, controla no máximo 2 ciclos de correção por tarefa, atualiza `PROGRESSO.md` e resume o resultado no fim. Plano de uma tarefa trivial é executado direto, sem subagentes. |
+| Skill `etapas` | Vira a sessão em orquestradora quando você pede um plano em etapas (ou aprova um plano no plan mode). Não escreve código: coordena os subagentes, controla no máximo 2 ciclos de correção por tarefa, atualiza `PROGRESSO.md` e resume o resultado no fim. Plano de uma tarefa trivial é executado direto, sem subagentes. Se o projeto já tem um plano de etapas (ex.: `docs/plano.md`), executa só a etapa pedida, sem arquiteto e sem criar `PLANO.md`. |
 | Skill `continuar` | Só manual. Encerra a rodada atual, faz commit (sem push) e gera o prompt de continuação para colar numa sessão nova. |
-| Agente `arquiteto` | `opus`, effort `high`. Lê o código e grava `PLANO.md` com tarefas pequenas (1 objetivo, até ~5 arquivos), riscos e critério de pronto. |
+| Agente `arquiteto` | `opus`, effort `high`. Só entra quando o projeto não tem plano. Lê o código e grava `PLANO.md` com tarefas pequenas (1 objetivo, até ~5 arquivos), riscos e critério de pronto. |
 | Agente `implementador` | `sonnet`, effort `medium`. Implementa exatamente a tarefa recebida, sem aumentar o escopo. |
 | Agente `revisor` | `opus`, effort `high`. Revisa o diff, roda testes/lint e devolve APROVADO ou uma lista objetiva de correções. |
 
@@ -50,10 +50,11 @@ Reinicie a sessão depois de instalar.
 ## Uso
 
 - Automático: peça algo como "crie um plano de execução em etapas para …" ou aprove um plano no plan mode.
-- Manual: `/fluxo-etapas:etapas <objetivo>`. Skills de plugin sempre levam o prefixo do plugin; no menu `/`, digite `etapas` para encontrá-la.
+- Plano já existente: peça a etapa, por exemplo "execute a etapa 3 do docs/plano.md". O orquestrador lê só essa etapa e a executa em sessões, sem arquiteto, sem `PLANO.md` e sem acrescentar tarefas ou etapas.
+- Manual: `/fluxo-etapas:etapas <objetivo>` ou `/fluxo-etapas:etapas docs/plano.md etapa 3`. Skills de plugin sempre levam o prefixo do plugin; no menu `/`, digite `etapas` para encontrá-la.
 - Para encerrar a rodada e gerar o prompt de continuação: `/fluxo-etapas:continuar`.
 
-O fluxo cria `PLANO.md` e `PROGRESSO.md` na raiz do projeto.
+O fluxo cria `PROGRESSO.md` na raiz do projeto, e também `PLANO.md` quando o projeto não tinha plano.
 
 ## Atualização
 

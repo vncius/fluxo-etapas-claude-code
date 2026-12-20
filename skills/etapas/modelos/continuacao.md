@@ -20,7 +20,7 @@ OBJETIVO DO PROJETO
 
 COMO COMEÇAR
 1. Acione /fluxo-etapas:etapas (skill "etapas").
-2. Leia PLANO.md e PROGRESSO.md antes de qualquer ação.
+2. Leia PROGRESSO.md e o plano que ele aponta na linha "Plano:" antes de qualquer ação.
 3. Confirme em 3–5 linhas o que entendeu do PROGRESSO.md e só então siga.
 
 PRÓXIMA TAREFA

@@ -6,6 +6,7 @@ Crie `PROGRESSO.md` na raiz do projeto com esta estrutura. Mantenha curto: cada 
 # PROGRESSO
 
 Rodada: Orquestrador #1
+Plano: <PLANO.md | caminho do plano do projeto> — <etapa pedida, se for plano do projeto>
 Objetivo: <1–2 linhas>
 
 ## Tarefa atual
