@@ -1,0 +1,12 @@
+{
+  "name": "fluxo-etapas",
+  "version": "1.0.0",
+  "description": "Orquestra desenvolvimento por etapas (arquiteto → implementador → revisor) com subagentes. Custo zero fora de planos de execução.",
+  "author": {
+    "name": "Vinicius Vieira Abreu",
+    "url": "https://github.com/vncius"
+  },
+  "homepage": "https://github.com/vncius/fluxo-etapas",
+  "repository": "https://github.com/vncius/fluxo-etapas",
+  "keywords": ["orquestracao", "subagentes", "plano", "etapas", "workflow"]
+}

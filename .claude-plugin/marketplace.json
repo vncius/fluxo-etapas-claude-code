@@ -1,0 +1,15 @@
+{
+  "name": "fluxo-etapas",
+  "description": "Marketplace do plugin fluxo-etapas: desenvolvimento por etapas com subagentes.",
+  "owner": {
+    "name": "Vinicius Vieira Abreu",
+    "url": "https://github.com/vncius"
+  },
+  "plugins": [
+    {
+      "name": "fluxo-etapas",
+      "source": "./",
+      "description": "Orquestra arquiteto → implementador → revisor com subagentes, só quando você pede um plano em etapas."
+    }
+  ]
+}
