@@ -1,3 +1,4 @@
+<!-- Mesmo procedimento de skills/continuar/SKILL.md: mantenha os dois iguais. -->
 # Passagem de bastão do orquestrador
 
 Siga estes passos em ordem:
