@@ -1,6 +1,6 @@
-# fluxo-etapas
+# Fluxo de Etapas — plugin para Claude Code
 
-Plugin do Claude Code que orquestra o desenvolvimento **por etapas com subagentes**: arquiteto → implementador → revisor, com o estado guardado em arquivos (`PLANO.md` e `PROGRESSO.md`) e passagem de bastão entre sessões.
+Plugin para o [Claude Code](https://code.claude.com) que orquestra o desenvolvimento **por etapas com subagentes**: arquiteto → implementador → revisor, com o estado guardado em arquivos (`PLANO.md` e `PROGRESSO.md`) e passagem de bastão entre sessões.
 
 ## Custo zero fora de planos
 
@@ -34,14 +34,14 @@ Nenhum subagente pode criar outros subagentes (a ferramenta `Agent` fica de fora
 Num terminal com o Claude Code aberto, em qualquer PC:
 
 ```
-/plugin marketplace add vncius/fluxo-etapas
+/plugin marketplace add vncius/fluxo-etapas-claude-code
 /plugin install fluxo-etapas@fluxo-etapas
 ```
 
 Ou pelo shell:
 
 ```powershell
-claude plugin marketplace add vncius/fluxo-etapas
+claude plugin marketplace add vncius/fluxo-etapas-claude-code
 claude plugin install fluxo-etapas@fluxo-etapas
 ```
 

@@ -1,6 +1,6 @@
 {
   "name": "fluxo-etapas",
-  "description": "Marketplace do plugin fluxo-etapas: desenvolvimento por etapas com subagentes.",
+  "description": "Marketplace do plugin fluxo-etapas para Claude Code: desenvolvimento por etapas com subagentes.",
   "owner": {
     "name": "Vinicius Vieira Abreu",
     "url": "https://github.com/vncius"
@@ -9,7 +9,7 @@
     {
       "name": "fluxo-etapas",
       "source": "./",
-      "description": "Orquestra arquiteto → implementador → revisor com subagentes, só quando você pede um plano em etapas."
+      "description": "Plugin do Claude Code: orquestra arquiteto → implementador → revisor com subagentes, só quando você pede um plano em etapas."
     }
   ]
 }
